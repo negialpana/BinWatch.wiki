@@ -14,6 +14,9 @@ Disable everything other that the above mentioned ones.
 
 Now select **Credentials** under **APIs & auth** in the left pane menu. Click Create new key, and then click iOS key to create the Google Maps SDK key. Enter the project’s bundle identifier and click Create to generate API KEY for iOS.
 
+**To Retrieving Current Location**
+* Enable myLocation property of GMSMapView. This property is observable using KVO.
+
 **From Our Side:**
 
 We have created a google account for the same.
