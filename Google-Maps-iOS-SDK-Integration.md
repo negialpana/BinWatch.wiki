@@ -19,6 +19,6 @@ Now select **Credentials** under **APIs & auth** in the left pane menu. Click Cr
 We have created a google account for the same.
 
 **Gmail:** BinWatch.ReapBenefit@gmail.com
-**Password:** <Will be given later>
+**Password:** Will be given later
 
 A project is created with the name **BinWatch-ReapBenefit** for API Key, which is available at **APIs and Auth->Credentials**
