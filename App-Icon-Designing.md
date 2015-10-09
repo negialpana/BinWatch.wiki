@@ -9,6 +9,6 @@ Launch Image Design
 
 * Created/Designed an Image 2208 × 2208.
 * Used http://apetools.webprofusion.com/tools/imagegorilla to generate different resolution images.
-* Added Full Screen imageview to LaunchScreen.xib. Added 768 × 1004, 1536 × 2008, 2304 × 3012 to image set.
+* Added Full Screen imageview to LaunchScreen.xib. Added 768 × 1004, 1536 × 2008, 2304 × 3012(Is this too big? Will Slicing solve this issue?) to image set.
 * Created a Launch Image in xcassets. Resolutions added picked from here - http://www.ios-developer.net/iphone-ipad-programmer/icons_and_graphics/default-image
 
