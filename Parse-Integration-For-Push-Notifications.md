@@ -1,5 +1,5 @@
 Parse.com Login - BinWatch.ReapBenefit@gmail.com / BinWatch Password
-
+Parse is supported on iOS 7 and above
 Configuring a Push Enabled iOS Application
 
 Make sure the bundle ID is correct
